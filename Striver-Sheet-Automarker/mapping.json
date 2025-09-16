@@ -1,0 +1,26 @@
+[
+    {
+      "problemName": "Two Sum",
+      "leetcodeSlug": "two-sum"
+    },
+    {
+      "problemName": "Best Time to Buy and Sell Stock",
+      "leetcodeSlug": "best-time-to-buy-and-sell-stock"
+    },
+    {
+      "problemName": "Remove Duplicates from Sorted Array",
+      "leetcodeSlug": "remove-duplicates-from-sorted-array"
+    },
+    {
+      "problemName": "Set Matrix Zeroes",
+      "leetcodeSlug": "set-matrix-zeroes"
+    },
+    {
+      "problemName": "Pascal's Triangle",
+      "leetcodeSlug": "pascals-triangle"
+    },
+    {
+      "problemName": "Next Permutation",
+      "leetcodeSlug": "next-permutation"
+    }
+  ]
